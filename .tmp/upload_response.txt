@@ -1,0 +1,1 @@
+{"id":4,"title":"Upload Debug","description":"debug","resourceType":"PDF","filePath":"uploads\\d0c6d990-4df7-4dd6-8013-6b85fdfe5c8c_test-upload.txt","fileName":"test-upload.txt","fileSize":13,"version":"1.0","isRestricted":false,"uploadedBy":null,"batches":null,"createdAt":"2026-03-25T10:35:51.3380329","updatedAt":"2026-03-25T10:35:51.3449051"}
